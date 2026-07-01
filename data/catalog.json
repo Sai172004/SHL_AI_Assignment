@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Java Assessment",
+    "skills": ["java", "spring", "backend"],
+    "roles": ["java developer", "backend developer"],
+    "url": "https://www.shl.com"
+  },
+  {
+    "name": "Python Assessment",
+    "skills": ["python", "django", "flask"],
+    "roles": ["python developer", "software engineer"],
+    "url": "https://www.shl.com"
+  },
+  {
+    "name": "SQL Assessment",
+    "skills": ["sql", "database", "mysql"],
+    "roles": ["sql developer", "database administrator", "data analyst"],
+    "url": "https://www.shl.com"
+  },
+  {
+    "name": "Problem Solving Assessment",
+    "skills": ["problem solving", "aptitude"],
+    "roles": ["software engineer", "developer"],
+    "url": "https://www.shl.com"
+  }
+]
